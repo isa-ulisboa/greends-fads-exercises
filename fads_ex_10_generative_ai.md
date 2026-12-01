@@ -17,6 +17,9 @@ responses in provided documentation, by grounding and RAG.
 
 ## Description of the exercise
 
+The exercise was generated with simulated content, it should not be used as reference for any application of data science to the domains of application.
+
+
 In this exercise you will: 
 1. Understand **Tokenization** (how text is split into sub-word tokens and mapped to IDs before entering the model).
 2. Experiment with **Inference Parameters** (`temperature`) to see how randomness affects outputs.
